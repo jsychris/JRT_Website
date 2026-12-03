@@ -175,6 +175,9 @@
   .bs-checks .chk input:checked+span{background:var(--ink);color:var(--yellow)}
   .bs-checks .chk input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
   .bs-error{background:var(--red);color:var(--paper);padding:10px 14px;font-size:14px}
+  .cb-video{display:flex;flex-direction:column;align-items:center;gap:16px}
+  .cb-video video{display:block;width:100%;max-width:340px;aspect-ratio:9/16;background:#000;border:2px solid var(--yellow)}
+  .cb-video .figure-l{max-width:340px;text-align:center}
   .cb-photos{margin-top:80px}
   .cb-photos-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:16px}
   #ball .gallery-arrows button{background:transparent;color:var(--paper);border-color:#555}
@@ -436,25 +439,17 @@ adopt, adapt, improve.</h2>
         <div class="mono">Charity Ball 2026 · Sat 28 November</div>
         <h3>You made<br/>it happen.</h3>
         <p style="font-size:16px;line-height:1.55;margin:0 0 14px">To everyone who came to the 2026 Charity Ball at the Royal Jersey Showground: thank you. You dressed up, dug deep and stayed on the dance floor until the very end. It was an amazing night.</p>
-        <p style="font-size:16px;line-height:1.55;margin:0">Huge thanks as well to our headline sponsor warm.je, every business that donated a raffle prize, the band, the RJA&amp;HS team, the Ball Committee, and the Tablers who once again put their dignity on the line for the Ball Show.</p>
+        <p style="font-size:16px;line-height:1.55;margin:0">Huge thanks as well to our headline sponsor warm.je, every business that donated a raffle prize, the band, the RJA&amp;HS team, the Ball Committee, and the Tablers who once again put their dignity on the line for this year's Ball Show, <em>Willy Wonka and the Chocolate Factory</em>.</p>
         <div class="meta">
           <div><strong>400+ GUESTS</strong>one very full showground</div>
           <div><strong>TOTAL RAISED</strong>still being counted. We'll share it soon</div>
         </div>
       </div>
-      <div class="ball-figures">
-        <div class="figure-row">
-          <div class="figure-n">400+</div>
-          <div class="figure-l">guests in black tie at the Royal Jersey Showground</div>
-        </div>
-        <div class="figure-row">
-          <div class="figure-n">1</div>
-          <div class="figure-l">Ball Show, written, produced and 'acted' by the Tablers themselves</div>
-        </div>
-        <div class="figure-row">
-          <div class="figure-n">7</div>
-          <div class="figure-l">months of planning by the Ball Committee. It ran like clockwork.</div>
-        </div>
+      <div class="cb-video">
+        <video controls playsinline preload="none" poster="assets/photos/cb26/web/cb26-highlights-poster.jpg">
+          <source src="assets/photos/cb26/web/cb26-highlights.mp4" type="video/mp4"/>
+        </video>
+        <div class="figure-l">Watch the highlights: 60 seconds of Willy Wonka and the Chocolate Factory, the 2026 Ball Show.</div>
       </div>
     </div>
 
@@ -764,13 +759,25 @@ const GALLERY = [
 })();
 
 // ----- CHARITY BALL 2026 PHOTOS -----
-// Put the CB26 photos in assets/photos/cb26/ and list them here (src is relative to assets/photos/).
-// Until then this shows Ball photos already on the site.
+// Web-sized copies of the CB26 photos live in assets/photos/cb26/web/ (originals are in assets/photos/cb26/).
 const CB26 = [
-  {src:'ball-winners.png', cap:'Charity Ball — winners on stage', size:'wide'},
-  {src:'panto.png', cap:'The Ball Show — Tabler-written, Tabler-acted', size:'wide'},
-  {src:'ball-trio.jpg', cap:'Backstage at the Ball Show', size:'tall'},
-  {src:'ball-showgirls.png', cap:'Ball entertainment', size:'wide'},
+  {src:'cb26/web/cb26-01.jpg', cap:'Jersey Round Table presents: Willy Wonka and the Chocolate Factory', size:'tall'},
+  {src:'cb26/web/cb26-02.jpg', cap:'The room, set for 400+ guests', size:'wide'},
+  {src:'cb26/web/cb26-03.jpg', cap:'Curtain up, seen from the dance floor', size:'tall'},
+  {src:'cb26/web/cb26-04.jpg', cap:'The full cast on stage', size:'wide'},
+  {src:'cb26/web/cb26-05.jpg', cap:'Willy Wonka makes his entrance', size:'tall'},
+  {src:'cb26/web/cb26-06.jpg', cap:'Mr Wonka himself', size:'tall'},
+  {src:'cb26/web/cb26-07.jpg', cap:'An Oompa Loompa in the wild', size:'tall'},
+  {src:'cb26/web/cb26-08.jpg', cap:'Beret, onions, moustache. Subtle.', size:'tall'},
+  {src:'cb26/web/cb26-09.jpg', cap:'Tin-can costume, full commitment', size:'tall'},
+  {src:'cb26/web/cb26-10.jpg', cap:'The tin can strikes a pose', size:'tall'},
+  {src:'cb26/web/cb26-11.jpg', cap:'Stars, stripes and a very gold room', size:'tall'},
+  {src:'cb26/web/cb26-12.jpg', cap:'Glow sticks up for the finale', size:'wide'},
+  {src:'cb26/web/cb26-13.jpg', cap:'Next stop: Jersey Airport', size:''},
+  {src:'cb26/web/cb26-14.jpg', cap:'Inside the Chocolate Factory', size:'tall'},
+  {src:'cb26/web/cb26-15.jpg', cap:'The Oompa Loompas, backstage', size:''},
+  {src:'cb26/web/cb26-16.jpg', cap:'Cast and crew after the show', size:'wide'},
+  {src:'cb26/web/cb26-17.jpg', cap:'Black tie, golden ticket', size:'tall'},
 ];
 (function buildCB(){
   const t = document.getElementById('cbTrack');
