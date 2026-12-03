@@ -1,9 +1,0 @@
-# Files Cloudflare should not publish with the site.
-# Original CB26 media (the page uses the web-sized copies in assets/photos/cb26/web/).
-# The original highlights reel is over Cloudflare's 25 MiB per-file limit.
-assets/photos/cb26/*.mp4
-assets/photos/cb26/*.mp3
-assets/photos/cb26/*.jpeg
-.assetsignore
-.git
-.gitignore
