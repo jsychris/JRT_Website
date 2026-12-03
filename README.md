@@ -38,7 +38,7 @@ Use Node 24 or later. Run `npm ci`, set `DATA_DIRECTORY` to a disposable or pers
 
 The original site is preserved in branch `archive/pre-members-site-2026-09-07` at commit `3e0f0f62dd2d71a1f2f5600f22c882012c0a6602`. It includes the original HTML, assets, uploads and planner PDF. Prefer a Railway rollback to the previous known-good deployment if cutover fails. Keep the members database volume intact when rolling back; do not delete it.
 
-Until Railway storage and environment settings are confirmed, the replacement lives on branch `railway-members-site`. The live `main` branch stays unchanged.
+`main` is the production branch: Railway deploys the site from it. The old Cloudflare-hosted static site has been retired.
 
 ## Member photos
 
