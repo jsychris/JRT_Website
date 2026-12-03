@@ -15,6 +15,16 @@ Public club website and private members' programme. Next.js 16 / React 19, Node 
 
 Passwords use salted scrypt hashes. Sessions use random tokens, stored hashed in the database, and HttpOnly/Secure/SameSite=Lax cookies with a 30-day lifetime. Access is checked on the server on every request. This application does not rely on forwarded ChatGPT identity headers. No email-sending provider is required; invitation delivery is manual.
 
+## Charity Ball interest alerts (optional)
+
+The Charity Ball page's interest form saves submissions for administrators (Members' area → Charity Ball interest). To also email the Ball team each time:
+
+1. Create a free account at resend.com and add the domain `jerseyroundtable.com`. Add the DNS records Resend shows in Cloudflare (DNS only, not proxied) and wait until Resend shows the domain as verified.
+2. Create a Resend API key with "Sending access" only.
+3. In Railway, set `RESEND_API_KEY` (secret) and `INTEREST_ALERT_FROM`, for example `Jersey Round Table <alerts@jerseyroundtable.com>`. Optionally set `INTEREST_ALERT_TO` (comma-separated; defaults to `charityball@jerseyroundtable.com`). Redeploy.
+
+Each alert contains the submission's details and replies go to the person who sent it. If an email fails, the submission is still saved; the failure is logged.
+
 ## What is included
 
 - Club history, community pages, joining and public events.
