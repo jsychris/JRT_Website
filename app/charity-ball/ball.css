@@ -56,12 +56,6 @@
 .ball-interest-done .textlink{background:none;border:0;padding:0;margin-top:18px;color:#806029;cursor:pointer}
 @media(max-width:800px){.ball-hero h1{font-size:4rem}.ball-hero-photo.ball-hero-photo{min-height:640px}.ball-strip{padding:4px 18px 12px}.ball-strip-item{height:260px}.ball-interest .wrap.ball-interest-grid{grid-template-columns:1fr;gap:34px}.ball-interest-form,.ball-interest-done{padding:22px}.ball-lightbox-nav{position:absolute;bottom:16px}.ball-lightbox-nav.prev{left:16px}.ball-lightbox-nav.next{right:16px}}
 /* Brochure credits: cast, sponsors, partners, raffle */
-.ball-cast-table{width:100%;border-collapse:collapse;font-size:1rem}
-.ball-cast-table th,.ball-cast-table td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid #e2dccf;vertical-align:top}
-.ball-cast-table thead th{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:#806029;border-bottom:2px solid var(--ball-gold)}
-.ball-cast-table tbody th{font-weight:700;color:var(--ball-ink);width:45%}
-.ball-cast-table td{color:#4d5a61}
-.ball-cast p{margin-top:20px}
 .ball-sponsors{background:var(--ball-paper)}
 .ball-sponsor-cards{display:grid;grid-template-columns:1fr;gap:24px;margin-top:40px}
 .ball-sponsor-cards article{display:grid;grid-template-columns:minmax(220px,.8fr) 1.4fr;column-gap:50px;align-items:center}
@@ -84,4 +78,8 @@
 .ball-name-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .ball-name-list li{border:1px solid #d2c7b4;border-radius:3px;padding:7px 12px;font-size:.92rem;background:#fff}
 .ball-name-list.major li{border-color:var(--ball-gold);background:#fbf4e4;font-weight:700}
-@media(max-width:800px){.ball-sponsor-cards{grid-template-columns:1fr;gap:20px}.ball-sponsor-cards article,.ball-sponsor-cards .ball-platinum,.ball-sponsor-cards .ball-gold{padding:24px;grid-template-columns:1fr}.ball-sponsor-cards article>p{grid-column:1;grid-row:auto;margin-top:14px}.ball-sponsor-cards .ball-platinum .ball-warm{font-size:4.6rem}.ball-cast-table{font-size:.92rem}.ball-cast-table tbody th{width:50%}}
+@media(max-width:800px){.ball-sponsor-cards{grid-template-columns:1fr;gap:20px}.ball-sponsor-cards article,.ball-sponsor-cards .ball-platinum,.ball-sponsor-cards .ball-gold{padding:24px;grid-template-columns:1fr}.ball-sponsor-cards article>p{grid-column:1;grid-row:auto;margin-top:14px}.ball-sponsor-cards .ball-platinum .ball-warm{font-size:4.6rem}}
+.ball-interest-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.ball-page .ball-interest-form p.ball-interest-privacy{color:#4d5a61;font-size:.85rem;line-height:1.5;margin:4px 0 14px}
+.ball-interest-privacy a{text-decoration:underline}
+.ball-interest-form .ball-button:disabled{opacity:.6;cursor:wait}
