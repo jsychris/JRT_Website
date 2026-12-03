@@ -164,6 +164,24 @@
   .bs-submit{margin-top:8px;background:var(--ink);color:var(--yellow);border:none;padding:18px;font-family:'Archivo Black';font-size:14px;letter-spacing:.05em;cursor:pointer;text-transform:uppercase;transition:background .15s}
   .bs-submit:hover{background:var(--red);color:var(--paper)}
   .bs-success{background:var(--ink);color:var(--yellow);padding:32px;border:2px solid var(--ink);font-size:15px;line-height:1.5;grid-column:1/-1}
+  .bs-field textarea{width:100%;background:transparent;border:none;border-bottom:1.5px solid var(--ink);color:var(--ink);font-family:'Archivo';font-size:15px;padding:8px 0;outline:none;resize:vertical}
+  .bs-field textarea::placeholder{color:#7a5500}
+  .bs-field textarea:focus{border-bottom-color:var(--red)}
+  .bs-checks{border:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .bs-checks legend{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#5a3f00;margin-bottom:8px;padding:0}
+  .bs-checks .chk{display:inline-flex;cursor:pointer;margin:0;font-family:'Archivo';font-size:14px;letter-spacing:0;text-transform:none;color:var(--ink)}
+  .bs-checks .chk input{position:absolute;opacity:0;width:1px;height:1px}
+  .bs-checks .chk span{border:1.5px solid var(--ink);padding:8px 12px;transition:background .15s,color .15s}
+  .bs-checks .chk input:checked+span{background:var(--ink);color:var(--yellow)}
+  .bs-checks .chk input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
+  .bs-error{background:var(--red);color:var(--paper);padding:10px 14px;font-size:14px}
+  .cb-video{display:flex;flex-direction:column;align-items:center;gap:16px}
+  .cb-video video{display:block;width:100%;max-width:340px;aspect-ratio:9/16;background:#000;border:2px solid var(--yellow)}
+  .cb-video .figure-l{max-width:340px;text-align:center}
+  .cb-photos{margin-top:80px}
+  .cb-photos-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:16px}
+  #ball .gallery-arrows button{background:transparent;color:var(--paper);border-color:#555}
+  #ball .gallery-arrows button:hover{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
   .bs-iframe-wrap{position:relative;z-index:1;background:#fff;padding:8px;border:1.5px solid var(--ink);min-height:985px;overflow:hidden}
   .bs-iframe-wrap iframe{display:block;width:100%;border:0;background:#fff}
   /* ---------- GALLERY CAROUSEL ---------- */
@@ -256,6 +274,7 @@
     .figure-n{font-size:60px}
     .ball-signup{grid-template-columns:1fr;padding:32px;gap:32px;margin-top:48px}
     .ball-signup .bs-left h3.display{font-size:44px !important}
+    .cb-photos{margin-top:48px}
     .gallery-wrap{margin:0 -20px}
     .gallery-track{padding:0 20px}
     .g-tile{width:280px;height:220px}
@@ -408,51 +427,86 @@ adopt, adapt, improve.</h2>
   </div>
 </section>
 
-<!-- CHARITY BALL -->
+<!-- CHARITY BALL — 2026 THANK YOU -->
 <section id="ball" class="dark">
   <div class="wrap">
     <div class="section-head">
       <div class="section-num" style="color:#888">§ 04 / The big one</div>
-      <h2 class="section-title" style="color:var(--paper)">The Charity Ball.<br/><span style="color:var(--yellow)">28 November.</span></h2>
+      <h2 class="section-title" style="color:var(--paper)">Thank you.<br/><span style="color:var(--yellow)">What a night.</span></h2>
     </div>
     <div class="ball">
       <div class="ball-card">
-        <div class="mono">Save the date · Black tie</div>
-        <h3>The 2026<br/>Charity Ball</h3>
-        <p style="font-size:16px;line-height:1.55;margin:0">A black-tie sit-down for over 400 guests at the Royal Jersey Showground. Drinks, 3-course dinner, Live band and the infamous Charity Ball show (written, produced and 'acted' by the Tablers themselves).  Long-time headline sponsor: warm.je.</p>
+        <div class="mono">Charity Ball 2026 · Sat 28 November</div>
+        <h3>You made<br/>it happen.</h3>
+        <p style="font-size:16px;line-height:1.55;margin:0 0 14px">To everyone who came to the 2026 Charity Ball at the Royal Jersey Showground: thank you. You dressed up, dug deep and stayed on the dance floor until the very end. It was an amazing night.</p>
+        <p style="font-size:16px;line-height:1.55;margin:0">Huge thanks as well to our headline sponsor warm.je, every business that donated a raffle prize, the band, the RJA&amp;HS team, the Ball Committee, and the Tablers who once again put their dignity on the line for this year's Ball Show, <em>Willy Wonka and the Chocolate Factory</em>.</p>
         <div class="meta">
-          <div><strong>SAT 28 NOV</strong>2026 &middot; 7pm</div>
-          <div>&gt;£20,000
-raised in 2025 for three local charities</div>
+          <div><strong>400+ GUESTS</strong>one very full showground</div>
+          <div><strong>TOTAL RAISED</strong>still being counted. We'll share it soon</div>
         </div>
       </div>
-      <div class="ball-figures">
-        <div class="figure-row">
-          <div class="figure-n">400+</div>
-          <div class="figure-l">guests at the RJA&amp;HS every year</div>
-        </div>
-        <div class="figure-row">
-          <div class="figure-n">&gt;£20k</div>
-          <div class="figure-l">distributed to local charities chosen by the table in 2025</div>
-        </div>
-        <div class="figure-row">
-          <div class="figure-n">7</div>
-          <div class="figure-l">months of planning by the Ball Committee. It runs like clockwork.</div>
-        </div>
+      <div class="cb-video">
+        <video controls playsinline preload="none" poster="assets/photos/cb26/web/cb26-highlights-poster.jpg">
+          <source src="assets/photos/cb26/web/cb26-highlights.mp4" type="video/mp4"/>
+        </video>
+        <div class="figure-l">Watch the highlights: 60 seconds of Willy Wonka and the Chocolate Factory, the 2026 Ball Show.</div>
       </div>
     </div>
 
-    <!-- BALL TICKET RESERVATION -->
+    <!-- CB26 PHOTOS -->
+    <div class="cb-photos">
+      <div class="cb-photos-head">
+        <div class="mono" style="font-size:11px;letter-spacing:.15em;color:#888;text-transform:uppercase">Photos from the night</div>
+        <div class="gallery-arrows">
+          <button id="cbPrev" aria-label="Previous photo">‹</button>
+          <button id="cbNext" aria-label="Next photo">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="gallery-wrap" id="cbWrap">
+    <div class="gallery-track" id="cbTrack"></div>
+  </div>
+  <div class="wrap">
+    <!-- EXPRESSION OF INTEREST -->
     <div class="ball-signup" id="ballSignup">
       <div class="bs-left">
-        <div class="mono" style="font-size:11px;letter-spacing:.15em;color:var(--ink)">RESERVE YOUR SEATS</div>
-        <h3 class="display" style="font-size:64px;color:var(--ink);margin:8px 0 12px">Sign up<br/>now.</h3>
-        <p style="font-size:15px;line-height:1.5;color:var(--ink);max-width:380px;margin:0">Tickets are released in waves and the Ball regularly sells out. Drop your details in and the Ball Committee will hold seats for you while we send over the bank details.</p>
-        <p class="mono" style="font-size:11px;letter-spacing:.1em;margin-top:20px;color:#444">GOES STRAIGHT TO <a href="/cdn-cgi/l/email-protection#fc9f949d8e9588859e9d9090bc96998e8f99858e93899298889d9e9099d29f9391" style="text-decoration:underline"><span class="__cf_email__" data-cfemail="8eede6effce7faf7ecefe2e2cee4ebfcfdebf7fce1fbe0eafaefece2eba0ede1e3">[email&#160;protected]</span></a></p>
+        <div class="mono" style="font-size:11px;letter-spacing:.15em;color:var(--ink)">CHARITY BALL 2027</div>
+        <h3 class="display" style="font-size:64px;color:var(--ink);margin:8px 0 12px">Be part of<br/>next year.</h3>
+        <p style="font-size:15px;line-height:1.5;color:var(--ink);max-width:380px;margin:0 0 14px">Planning for 2027 starts now. Whether you want first dibs on tickets, to put your business in front of 400+ guests, to donate a raffle prize or to lend a hand, tell us and the Ball Committee will be in touch.</p>
+        <p style="font-size:15px;line-height:1.5;color:var(--ink);max-width:380px;margin:0">No commitment, just an expression of interest.</p>
+        <p class="mono" style="font-size:11px;letter-spacing:.1em;margin-top:20px;color:#444">GOES STRAIGHT TO <a href="mailto:charityball@jerseyroundtable.com" style="text-decoration:underline">charityball@jerseyroundtable.com</a></p>
       </div>
-      <div class="bs-iframe-wrap">
-        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScVM_dTLTBhW2L0H3oRCN4jT03wXJioIkM-_nr7O63S8BR-jQ/viewform?embedded=true" width="100%" height="985" frameborder="0" marginheight="0" marginwidth="0" title="Charity Ball ticket reservation">Loading…</iframe>
-      </div>
+      <form class="bs-form" id="ballForm" novalidate>
+        <div class="bs-field"><label for="eoiName">Name *</label><input id="eoiName" name="name" type="text" autocomplete="name" placeholder="Your full name" required/></div>
+        <div class="bs-field"><label for="eoiEmail">Email *</label><input id="eoiEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required/></div>
+        <div class="bs-field"><label for="eoiPhone">Phone</label><input id="eoiPhone" name="phone" type="tel" autocomplete="tel" placeholder="07797 000000"/></div>
+        <div class="bs-field"><label for="eoiHeard">How did you hear about us?</label>
+          <select id="eoiHeard" name="heard">
+            <option value="">Choose one</option>
+            <option>I was at the 2026 Ball</option>
+            <option>A friend or family member</option>
+            <option>A Round Table member</option>
+            <option>Social media</option>
+            <option>Through a sponsor or my work</option>
+            <option>Press or radio</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <fieldset class="bs-field bs-checks">
+          <legend>I'm interested in *</legend>
+          <label class="chk"><input type="checkbox" name="interest" value="Attending the 2027 Ball"/><span>Attending the 2027 Ball</span></label>
+          <label class="chk"><input type="checkbox" name="interest" value="Sponsorship"/><span>Sponsorship</span></label>
+          <label class="chk"><input type="checkbox" name="interest" value="Donating raffle or auction prizes"/><span>Donating raffle or auction prizes</span></label>
+          <label class="chk"><input type="checkbox" name="interest" value="Supporting or volunteering"/><span>Supporting or volunteering</span></label>
+          <label class="chk"><input type="checkbox" name="interest" value="Making a donation"/><span>Making a donation</span></label>
+          <label class="chk"><input type="checkbox" name="interest" value="Joining Round Table"/><span>Joining Round Table</span></label>
+          <label class="chk"><input type="checkbox" name="interest" value="Something else"/><span>Something else</span></label>
+        </fieldset>
+        <div class="bs-field"><label for="eoiMsg">Anything else?</label><textarea id="eoiMsg" name="message" rows="3" placeholder="Optional"></textarea></div>
+        <div class="bs-error" id="eoiError" role="alert" hidden></div>
+        <button class="bs-submit" type="submit">Register my interest →</button>
+      </form>
     </div>
   </div>
 </section>
@@ -704,6 +758,38 @@ const GALLERY = [
   `).join('');
 })();
 
+// ----- CHARITY BALL 2026 PHOTOS -----
+// Web-sized copies of the CB26 photos live in assets/photos/cb26/web/ (originals are in assets/photos/cb26/).
+const CB26 = [
+  {src:'cb26/web/cb26-01.jpg', cap:'Jersey Round Table presents: Willy Wonka and the Chocolate Factory', size:'tall'},
+  {src:'cb26/web/cb26-02.jpg', cap:'The room, set for 400+ guests', size:'wide'},
+  {src:'cb26/web/cb26-03.jpg', cap:'Curtain up, seen from the dance floor', size:'tall'},
+  {src:'cb26/web/cb26-04.jpg', cap:'The full cast on stage', size:'wide'},
+  {src:'cb26/web/cb26-05.jpg', cap:'Willy Wonka makes his entrance', size:'tall'},
+  {src:'cb26/web/cb26-06.jpg', cap:'Mr Wonka himself', size:'tall'},
+  {src:'cb26/web/cb26-07.jpg', cap:'An Oompa Loompa in the wild', size:'tall'},
+  {src:'cb26/web/cb26-08.jpg', cap:'Beret, onions, moustache. Subtle.', size:'tall'},
+  {src:'cb26/web/cb26-09.jpg', cap:'Tin-can costume, full commitment', size:'tall'},
+  {src:'cb26/web/cb26-10.jpg', cap:'The tin can strikes a pose', size:'tall'},
+  {src:'cb26/web/cb26-11.jpg', cap:'Stars, stripes and a very gold room', size:'tall'},
+  {src:'cb26/web/cb26-12.jpg', cap:'Glow sticks up for the finale', size:'wide'},
+  {src:'cb26/web/cb26-13.jpg', cap:'Next stop: Jersey Airport', size:''},
+  {src:'cb26/web/cb26-14.jpg', cap:'Inside the Chocolate Factory', size:'tall'},
+  {src:'cb26/web/cb26-15.jpg', cap:'The Oompa Loompas, backstage', size:''},
+  {src:'cb26/web/cb26-16.jpg', cap:'Cast and crew after the show', size:'wide'},
+  {src:'cb26/web/cb26-17.jpg', cap:'Black tie, golden ticket', size:'tall'},
+];
+(function buildCB(){
+  const t = document.getElementById('cbTrack');
+  if(!t) return;
+  t.innerHTML = CB26.map((g,i)=>`
+    <div class="g-tile ${g.size}" data-i="${i}" data-cap="${g.cap.replace(/"/g,'&quot;')}">
+      <img src="assets/photos/${g.src}" alt="${g.cap.replace(/"/g,'&quot;')}" loading="lazy" />
+      <div class="overlay">${g.cap}</div>
+    </div>
+  `).join('');
+})();
+
 // ----- EVENTS DATA -----
 const EVENTS = [
   // ----- UPCOMING (2026/27 planner) -----
@@ -726,7 +812,7 @@ const EVENTS = [
   {date:'2026-10-13', label:'13 OCT', dow:'TUE', title:'Talk: Alan Blair', tag:'GUESTS WELCOME', body:'An evening with one of Durrell\u2019s leading voices on rewilding.', loc:'Clubhouse · 7.30pm'},
   {date:'2026-10-15', label:'15 OCT', dow:'THU', title:'Skinflint Night', body:'Bring the cheapest gift you can find. Best worst wins. A Round Table classic.', loc:'Clubhouse · 7pm'},
   {date:'2026-11-07', label:'07 NOV', dow:'SAT', title:'Charity Fireworks', tag:'CHARITY', body:'Gates, glow-sticks, fireworks. The traditional November fundraiser.', loc:'St Aubin\u2019s Bay'},
-  {date:'2026-11-28', label:'28 NOV', dow:'SAT', title:'Charity Ball 2026', tag:'BIG ONE', body:'Black-tie sit-down for 400\u2013500 at the RJA &amp; HS Royal Jersey Showground. Live band, the famous Tabler-written show, headline sponsor warm.je. Tickets August.', loc:'RJA &amp; HS, Trinity'},
+  {date:'2026-11-28', label:'28 NOV', dow:'SAT', title:'Charity Ball 2026', tag:'THANK YOU', body:'What a night. 400+ guests at the Royal Jersey Showground, the famous Tabler-written show and a packed dance floor. Thank you to everyone who came.', loc:'RJA &amp; HS, Trinity'},
   {date:'2026-12-05', label:'05 DEC', dow:'SAT', title:'Christmas Sleigh Runs begin', tag:'CHARITY', body:'Three weeks. Every parish. One very real beard. £8k+ raised at the doorstep each year.', loc:'Around the island'},
   {date:'2026-12-16', label:'16 DEC', dow:'WED', title:'Christmas Chinese', body:'Members\u2019 Christmas dinner \u2014 same restaurant, same lazy Susan, ten years running.', loc:'St Helier'},
   {date:'2027-01-19', label:'19 JAN', dow:'TUE', title:'Founders\u2019 Night', tag:'PARTNERS', body:'Honouring the small group of friends who chartered No. 192 in 1948.', loc:'Clubhouse · 7.30pm'},
@@ -767,10 +853,10 @@ function render(){
 render();
 
 // ----- LIGHTBOX -----
-const tiles = [...document.querySelectorAll('.g-tile')].filter(t=>!t.classList.contains('placeholder'));
 const lb = document.getElementById('lightbox');
 const lbImg = document.getElementById('lbImg');
 const lbCap = document.getElementById('lbCap');
+let tiles = [];
 let lbIdx = 0;
 function openLB(i){
   lbIdx = i;
@@ -779,11 +865,16 @@ function openLB(i){
   lbCap.textContent = t.dataset.cap || '';
   lb.classList.add('on');
 }
-tiles.forEach((t,i)=>t.addEventListener('click',e=>{
-  // ignore clicks that happened during a drag
-  if(galDragged){galDragged=false;return}
-  openLB(i);
-}));
+let galDragged = false;
+document.querySelectorAll('.gallery-track').forEach(track=>{
+  const set = [...track.querySelectorAll('.g-tile')].filter(t=>!t.classList.contains('placeholder'));
+  set.forEach((t,i)=>t.addEventListener('click',()=>{
+    // ignore clicks that happened during a drag
+    if(galDragged){galDragged=false;return}
+    tiles = set;
+    openLB(i);
+  }));
+});
 document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('on'));
 document.getElementById('lbPrev').addEventListener('click',()=>openLB((lbIdx-1+tiles.length)%tiles.length));
 document.getElementById('lbNext').addEventListener('click',()=>openLB((lbIdx+1)%tiles.length));
@@ -795,60 +886,54 @@ document.addEventListener('keydown',e=>{
   if(e.key==='ArrowRight') openLB((lbIdx+1)%tiles.length);
 });
 
-// ----- GALLERY CONTROLS (arrows + drag + auto-advance) -----
-const galWrap = document.getElementById('galleryWrap');
-let galDragged = false;
-function galStep(dir){
-  galWrap.scrollBy({left: dir * 520, behavior:'smooth'});
-}
-document.getElementById('galPrev').addEventListener('click',()=>{pauseAuto(); galStep(-1);});
-document.getElementById('galNext').addEventListener('click',()=>{pauseAuto(); galStep(1);});
-
-let galAuto = null;
-function startAuto(){
-  if(galAuto) return;
-  galAuto = setInterval(()=>{
-    const max = galWrap.scrollWidth - galWrap.clientWidth;
-    if(galWrap.scrollLeft >= max - 2){
-      galWrap.scrollTo({left:0,behavior:'smooth'});
-    } else {
-      galWrap.scrollBy({left:1,behavior:'auto'});
-    }
-  }, 60);
-}
-let pauseTimer;
-function pauseAuto(){
-  clearInterval(galAuto); galAuto = null;
-  clearTimeout(pauseTimer);
-  pauseTimer = setTimeout(startAuto, 4500);
-}
-startAuto();
-galWrap.addEventListener('mouseenter',pauseAuto);
-galWrap.addEventListener('wheel',pauseAuto,{passive:true});
-galWrap.addEventListener('touchstart',pauseAuto,{passive:true});
-
-// drag-to-scroll
-(function dragScroll(){
+// ----- CAROUSEL CONTROLS (arrows + drag + auto-advance) -----
+function initCarousel(wrapId, prevId, nextId){
+  const wrap = document.getElementById(wrapId);
+  if(!wrap) return;
+  const step = dir => wrap.scrollBy({left: dir * 520, behavior:'smooth'});
+  let auto = null, pauseTimer;
+  function startAuto(){
+    if(auto) return;
+    auto = setInterval(()=>{
+      const max = wrap.scrollWidth - wrap.clientWidth;
+      if(wrap.scrollLeft >= max - 2) wrap.scrollTo({left:0,behavior:'smooth'});
+      else wrap.scrollBy({left:1,behavior:'auto'});
+    }, 60);
+  }
+  function pauseAuto(){
+    clearInterval(auto); auto = null;
+    clearTimeout(pauseTimer);
+    pauseTimer = setTimeout(startAuto, 4500);
+  }
+  document.getElementById(prevId)?.addEventListener('click',()=>{pauseAuto(); step(-1);});
+  document.getElementById(nextId)?.addEventListener('click',()=>{pauseAuto(); step(1);});
+  startAuto();
+  wrap.addEventListener('mouseenter',pauseAuto);
+  wrap.addEventListener('wheel',pauseAuto,{passive:true});
+  wrap.addEventListener('touchstart',pauseAuto,{passive:true});
+  // drag-to-scroll
   let isDown=false, startX=0, startScroll=0, moved=0;
-  galWrap.addEventListener('mousedown',e=>{
+  wrap.addEventListener('mousedown',e=>{
     isDown=true; moved=0; galDragged=false;
-    startX=e.pageX; startScroll=galWrap.scrollLeft;
-    galWrap.style.cursor='grabbing';
+    startX=e.pageX; startScroll=wrap.scrollLeft;
+    wrap.style.cursor='grabbing';
     pauseAuto();
   });
   window.addEventListener('mouseup',()=>{
     if(isDown && moved>6) galDragged = true;
     isDown=false;
-    galWrap.style.cursor='';
+    wrap.style.cursor='';
   });
   window.addEventListener('mousemove',e=>{
     if(!isDown) return;
     const dx = e.pageX - startX;
     moved = Math.abs(dx);
     if(moved>4) e.preventDefault();
-    galWrap.scrollLeft = startScroll - dx;
+    wrap.scrollLeft = startScroll - dx;
   });
-})();
+}
+initCarousel('galleryWrap','galPrev','galNext');
+initCarousel('cbWrap','cbPrev','cbNext');
 
 // ----- MOBILE NAV -----
 const nav = document.getElementById('primary-nav');
@@ -878,21 +963,44 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
   });
 });
 
+// ----- CHARITY BALL EXPRESSION OF INTEREST -----
 document.getElementById('ballForm')?.addEventListener('submit',e=>{
   e.preventDefault();
   const f = e.target;
+  const err = document.getElementById('eoiError');
   const name = f.name.value.trim();
   const email = f.email.value.trim();
   const phone = f.phone.value.trim();
-  const tickets = f.tickets.value;
-  const subj = encodeURIComponent(`Charity Ball ticket reservation — ${name}`);
+  const heard = f.heard.value;
+  const message = f.message.value.trim();
+  const interests = [...f.querySelectorAll('input[name="interest"]:checked')].map(c=>c.value);
+  const problems = [];
+  if(!name) problems.push('your name');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) problems.push('a valid email');
+  if(!interests.length) problems.push('at least one thing you\u2019re interested in');
+  if(problems.length){
+    err.textContent = 'Please add ' + problems.join(', ') + '.';
+    err.hidden = false;
+    return;
+  }
+  err.hidden = true;
+  const subj = encodeURIComponent(`Charity Ball 2027 expression of interest — ${name}`);
   const body = encodeURIComponent(
-    `Hi Ball Committee,\n\nI'd like to reserve ${tickets} for the 2026 Charity Ball.\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nThanks!`
-  );
+`Hi Ball Committee,
+
+I'd like to register my interest in the Charity Ball.
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone || '-'}
+How I heard about you: ${heard || '-'}
+Interested in: ${interests.join(', ')}
+${message ? `\nMessage:\n${message}\n` : ''}
+Thanks!`);
   window.location.href = `mailto:charityball@jerseyroundtable.com?subject=${subj}&body=${body}`;
   setTimeout(()=>{
     const card = document.getElementById('ballSignup');
-    if(card) card.innerHTML = `<div class="bs-success"><strong style="font-family:'Archivo Black';font-size:22px;display:block;margin-bottom:8px;color:var(--yellow)">Your email client just opened.</strong>Hit send and the Ball Committee will hold ${tickets || 'your seats'} for you. If nothing happened, email <a href="mailto:charityball@jerseyroundtable.com" style="color:var(--yellow);text-decoration:underline">charityball@jerseyroundtable.com</a> directly with your name, phone and ticket count.</div>`;
+    if(card) card.innerHTML = `<div class="bs-success"><strong style="font-family:'Archivo Black';font-size:22px;display:block;margin-bottom:8px;color:var(--yellow)">Your email app just opened.</strong>Hit send and the Ball Committee will be in touch about 2027. If nothing happened, email <a href="mailto:charityball@jerseyroundtable.com" style="color:var(--yellow);text-decoration:underline">charityball@jerseyroundtable.com</a> with your name, phone and what you\u2019re interested in.</div>`;
   }, 600);
 });
 
