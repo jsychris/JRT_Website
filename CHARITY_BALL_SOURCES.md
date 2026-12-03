@@ -33,3 +33,9 @@ No reliable additional Gallery article or cumulative fundraising total was found
 Existing club-owned repository assets are reused: `new-20.jpg` (dance floor/live band) and `ball-showgirls.png` (historic Ball group). Both were visually inspected and are labelled as previous events. Next Image reserves layout dimensions; the hero is prioritised and the secondary image loads lazily. No external image requests, tracking, additional dependencies, authentication changes or database mutations were introduced.
 
 Page-specific styles provide the event's dark/gold treatment. The shared site keeps its existing brand; homepage promotion and navigation, impact and events links expose the new route. The supplied screenshot's art is used as factual input, not republished with phone/Facebook interface chrome.
+
+## December 2026: thank-you page
+
+After the Ball (28 November 2026) the page became a thank-you page. Photos and the highlights reel were supplied by the club (uploaded to the repository as CB26 media) and are served as web-sized copies from `public/assets/photos/cb26/`. The 2026 Ball Show was *Willy Wonka and the Chocolate Factory*, as shown on the show's title screen in those photos. The total raised is not yet published, so the page says it is still being counted.
+
+The 2027 expression-of-interest form builds a pre-filled email to charityball@jerseyroundtable.com in the visitor's own email app. It sends nothing to this website and stores no personal details.
