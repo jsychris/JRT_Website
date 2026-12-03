@@ -55,3 +55,24 @@
 .ball-interest-done a{text-decoration:underline}
 .ball-interest-done .textlink{background:none;border:0;padding:0;margin-top:18px;color:#806029;cursor:pointer}
 @media(max-width:800px){.ball-hero h1{font-size:4rem}.ball-hero-photo.ball-hero-photo{min-height:640px}.ball-strip{padding:4px 18px 12px}.ball-strip-item{height:260px}.ball-interest .wrap.ball-interest-grid{grid-template-columns:1fr;gap:34px}.ball-interest-form,.ball-interest-done{padding:22px}.ball-lightbox-nav{position:absolute;bottom:16px}.ball-lightbox-nav.prev{left:16px}.ball-lightbox-nav.next{right:16px}}
+/* Brochure credits: cast, sponsors, partners, raffle */
+.ball-cast-table{width:100%;border-collapse:collapse;font-size:1rem}
+.ball-cast-table th,.ball-cast-table td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid #e2dccf;vertical-align:top}
+.ball-cast-table thead th{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:#806029;border-bottom:2px solid var(--ball-gold)}
+.ball-cast-table tbody th{font-weight:700;color:var(--ball-ink);width:45%}
+.ball-cast-table td{color:#4d5a61}
+.ball-cast p{margin-top:20px}
+.ball-sponsors{background:var(--ball-paper)}
+.ball-sponsor-cards{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.ball-sponsor-cards article{background:#fff;border-top:3px solid var(--ball-gold);padding:32px}
+.ball-sponsor-cards .ball-number{display:block;text-transform:uppercase;margin-bottom:10px}
+.ball-sponsor-cards p{margin-top:14px}
+.ball-warm.ball-bwci{letter-spacing:-.04em}
+.ball-credits{margin-top:56px;border-top:1px solid #d2c7b4;padding-top:30px}
+.ball-credits h3,.ball-raffle h3{font-size:1.1rem;margin:0 0 16px}
+.ball-raffle h3+ul{margin-bottom:34px}
+.ball-raffle p{margin-top:20px}
+.ball-name-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.ball-name-list li{border:1px solid #d2c7b4;border-radius:3px;padding:7px 12px;font-size:.92rem;background:#fff}
+.ball-name-list.major li{border-color:var(--ball-gold);background:#fbf4e4;font-weight:700}
+@media(max-width:800px){.ball-sponsor-cards{grid-template-columns:1fr;gap:20px}.ball-sponsor-cards article{padding:24px}.ball-cast-table{font-size:.92rem}.ball-cast-table tbody th{width:50%}}
