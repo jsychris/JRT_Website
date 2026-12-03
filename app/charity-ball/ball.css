@@ -63,7 +63,16 @@
 .ball-cast-table td{color:#4d5a61}
 .ball-cast p{margin-top:20px}
 .ball-sponsors{background:var(--ball-paper)}
-.ball-sponsor-cards{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.ball-sponsor-cards{display:grid;grid-template-columns:1fr;gap:24px;margin-top:40px}
+.ball-sponsor-cards article{display:grid;grid-template-columns:minmax(220px,.8fr) 1.4fr;column-gap:50px;align-items:center}
+.ball-sponsor-cards article>.ball-number,.ball-sponsor-cards article>a{grid-column:1}
+.ball-sponsor-cards article>p{grid-column:2;grid-row:1/span 2;margin:0}
+.ball-sponsor-cards .ball-platinum{padding:44px;border-top-width:4px}
+.ball-sponsor-cards .ball-platinum .ball-warm{font-size:6.5rem}
+.ball-sponsor-cards .ball-platinum p{font-size:1.15rem;line-height:1.6;color:var(--ball-ink)}
+.ball-sponsor-cards .ball-gold{padding:26px 32px;border-top-width:2px}
+.ball-sponsor-cards .ball-gold .ball-warm{font-size:3.2rem}
+.ball-sponsor-cards .ball-gold .ball-warm span{font-size:1.1rem;margin-top:6px}
 .ball-sponsor-cards article{background:#fff;border-top:3px solid var(--ball-gold);padding:32px}
 .ball-sponsor-cards .ball-number{display:block;text-transform:uppercase;margin-bottom:10px}
 .ball-sponsor-cards p{margin-top:14px}
@@ -75,4 +84,4 @@
 .ball-name-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .ball-name-list li{border:1px solid #d2c7b4;border-radius:3px;padding:7px 12px;font-size:.92rem;background:#fff}
 .ball-name-list.major li{border-color:var(--ball-gold);background:#fbf4e4;font-weight:700}
-@media(max-width:800px){.ball-sponsor-cards{grid-template-columns:1fr;gap:20px}.ball-sponsor-cards article{padding:24px}.ball-cast-table{font-size:.92rem}.ball-cast-table tbody th{width:50%}}
+@media(max-width:800px){.ball-sponsor-cards{grid-template-columns:1fr;gap:20px}.ball-sponsor-cards article,.ball-sponsor-cards .ball-platinum,.ball-sponsor-cards .ball-gold{padding:24px;grid-template-columns:1fr}.ball-sponsor-cards article>p{grid-column:1;grid-row:auto;margin-top:14px}.ball-sponsor-cards .ball-platinum .ball-warm{font-size:4.6rem}.ball-cast-table{font-size:.92rem}.ball-cast-table tbody th{width:50%}}
