@@ -5,6 +5,7 @@ import {rateLimit,tokenHash} from '@/lib/account-core.mjs';
 import {currentAccount} from '@/lib/auth';
 import {audit} from '@/lib/audit.mjs';
 import {normaliseInterest,toCsv,MAX_STORED,RETENTION_DAYS} from '@/lib/interest';
+import {sendInterestAlert} from '@/lib/alerts';
 export const dynamic='force-dynamic';
 const reply=(data:any,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}});
 const fail=(error:string,status=400)=>reply({error},status);
@@ -29,6 +30,7 @@ export async function POST(request:Request){try{
  const count=(d.prepare('SELECT COUNT(*) AS n FROM ball_interest').get() as any).n;
  if(count>=MAX_STORED)return fail('We can’t take more submissions online right now. Please email charityball@jerseyroundtable.com.',503);
  d.prepare('INSERT INTO ball_interest (id,created,name,email,phone,heard,interests_json,message) VALUES (?,?,?,?,?,?,?,?)').run(crypto.randomUUID(),new Date().toISOString(),entry.name,entry.email,entry.phone,entry.heard,JSON.stringify(entry.interests),entry.message);
+ await sendInterestAlert(entry); // Already saved, so a failed email loses nothing.
  return reply({ok:true});
 }catch(e){if(e instanceof RequestError)return fail(e.message,e.status);console.error('Interest save failed',e);return fail('Your details could not be saved. Please try again, or email charityball@jerseyroundtable.com.',503);}}
 
